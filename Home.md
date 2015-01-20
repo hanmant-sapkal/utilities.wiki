@@ -1,4 +1,4 @@
-<?php
+`<?php
 
 /**
  * hook_menu
@@ -159,4 +159,4 @@ function utilities_theme($existing, $type, $theme, $path)
         'path' => drupal_get_path('module', 'utilities'),
   );
   return $themes;
-}
+}`
